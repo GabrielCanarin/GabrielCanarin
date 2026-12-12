@@ -51,9 +51,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
   <a href="https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-04-dark.svg"><img alt="Automated testing portfolio" src="assets/card-04-light.svg" width="49%"></picture></a>
 </p>
 
-<sub>Test suites: <a href="https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests">Playwright</a> | <a href="https://github.com/GabrielCanarin/GabrielSalazar-Turma2-Trabalho01">Jest</a> | <a href="https://github.com/GabrielCanarin/GabrielSalazar-Tuma02-API">PactumJS</a> | <a href="https://github.com/GabrielCanarin/GabrielSalazar_k6_Tests">k6</a></sub>
-
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
