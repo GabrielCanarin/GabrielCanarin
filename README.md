@@ -31,7 +31,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
 - **Por fora:** criando jogos e ferramentas para Unity e Blender
 - **Formação:** bacharel em Engenharia de Software pela UniSATC (2025), com TCC sobre acessibilidade em jogos indie
 
-**Projetos em destaque:** o sistema de movimentação em primeira pessoa publicado na Unity Asset Store, o GameBase (template Unity 6 para desenvolvimento de jogos guiado por IA), o Base (template de monorepo full-stack com regras test-first) e um portfólio de testes automatizados com Playwright, Jest, PactumJS e k6.
+**Projetos em destaque:** o sistema de movimentação em primeira pessoa publicado na Unity Asset Store, o GameBase (template Unity 6 para desenvolvimento de jogos guiado por IA), o Base (template de monorepo full-stack com regras test-first) e os projetos de testes automatizados da faculdade.
 
 </details>
 
@@ -48,7 +48,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
 </p>
 <p>
   <a href="https://github.com/GabrielCanarin/Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-03-dark.svg"><img alt="Base, full-stack monorepo template" src="assets/card-03-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-04-dark.svg"><img alt="Automated testing portfolio" src="assets/card-04-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-04-dark.svg"><img alt="Automated testing, college coursework" src="assets/card-04-light.svg" width="49%"></picture></a>
 </p>
 
 <br>
@@ -60,7 +60,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Back-end: PHP, Laravel, MySQL, C#, SQL Server, Python. Front-end: Svelte, React, JavaScript, HTML, CSS. Games and 3D: Unity, Blender, Substance Painter, Figma. AI: Claude, local LLMs, ComfyUI workflows. Testing: Playwright, Jest, PactumJS, k6." src="assets/stack-light.svg" width="100%">
+  <img alt="Back-end: PHP, Laravel, MySQL, C#, SQL Server, Python. Front-end: Svelte, React, JavaScript, HTML, CSS. Games and 3D: Unity, Blender, Substance Painter, Figma. AI: Claude, local LLMs, ComfyUI workflows." src="assets/stack-light.svg" width="100%">
 </picture>
 
 <br><br>
