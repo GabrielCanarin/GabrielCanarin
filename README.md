@@ -31,7 +31,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
 - **Por fora:** criando jogos e ferramentas para Unity e Blender
 - **Formação:** bacharel em Engenharia de Software pela UniSATC (2025), com TCC sobre acessibilidade em jogos indie
 
-**Projetos em destaque:** o sistema de movimentação em primeira pessoa publicado na Unity Asset Store, o GameBase (template Unity 6 para desenvolvimento de jogos guiado por IA), o Base (template de monorepo full-stack com regras test-first) e os projetos de testes automatizados da faculdade.
+**Projetos em destaque:** o sistema de movimentação em primeira pessoa publicado na Unity Asset Store, o WorkFlow (extensão gratuita do Blender que transforma uma imagem em modelos 3D texturizados, com IA rodando no próprio PC), o Base (template de monorepo full-stack com regras test-first) e os projetos de testes automatizados da faculdade.
 
 </details>
 
@@ -44,7 +44,7 @@ Meu diferencial está antes do código: ouvir o problema real, questionar o proc
 
 <p>
   <a href="https://assetstore.unity.com/packages/templates/systems/advanced-first-person-movement-system-355690"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-01-dark.svg"><img alt="Advanced First Person Movement System, Unity Asset Store" src="assets/card-01-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/GabrielCanarin/GameBase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg"><img alt="GameBase, Unity 6 template for AI-guided game development" src="assets/card-02-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/GabrielCanarin/WorkFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg"><img alt="WorkFlow, Blender extension that turns one image into textured 3D models" src="assets/card-02-light.svg" width="49%"></picture></a>
 </p>
 <p>
   <a href="https://github.com/GabrielCanarin/Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-03-dark.svg"><img alt="Base, full-stack monorepo template" src="assets/card-03-light.svg" width="49%"></picture></a>
